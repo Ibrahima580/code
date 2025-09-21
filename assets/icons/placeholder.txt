@@ -1,0 +1,2 @@
+This folder contains app icons and UI elements.
+Icons will be added here for the Olympic tourism app.

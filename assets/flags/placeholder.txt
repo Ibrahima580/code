@@ -1,0 +1,2 @@
+This folder contains country flag images.
+Flag images will be added here for the Olympic tourism app.
